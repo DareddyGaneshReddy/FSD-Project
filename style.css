@@ -1,0 +1,22 @@
+body {
+    background: linear-gradient(to right, #ff7e5f, #feb47b, #6a11cb, #2575fc);
+        }
+        h1 {
+            color: red;
+            text-align: center;
+        }
+        p {
+            color: yellow;
+            font-family: oleo script;
+            font-size: 130%;
+        }
+        a {
+            margin-right: 150px;
+            font-family:Verdana, Geneva, Tahoma, sans-serif;
+            color: white;
+        }
+        table, th, td {
+            color: rgb(136, 242, 6);
+            font-size: 150%;
+            border: 5px solid black;
+        }
